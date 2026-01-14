@@ -141,3 +141,10 @@ screencap.png
 tmp
 
 external/LibreHardwareMonitor/LibreHardwareMonitorLib.sys
+
+# New theme engine testing
+res/themes/NZXT_color_ui/
+res/themes/Vantic
+
+# Fonts cache
+res/fonts/cache
